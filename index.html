@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nutella Fan Site</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #fff4df;
+      color: #4b1f0d;
+    }
+
+    header {
+      background: #8b1e0f;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    header h1 {
+      font-size: 34px;
+      font-weight: 900;
+    }
+
+    nav {
+      margin-top: 12px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 10px;
+      font-weight: bold;
+    }
+
+    .hero {
+      min-height: 430px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px 20px;
+      background: linear-gradient(135deg, #f5d08a, #fff4df);
+    }
+
+    .hero h2 {
+      font-size: 48px;
+      color: #8b1e0f;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 20px;
+      margin-bottom: 25px;
+    }
+
+    .button {
+      display: inline-block;
+      background: #8b1e0f;
+      color: white;
+      padding: 14px 25px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .button:hover {
+      transform: scale(1.08);
+      background: #641307;
+    }
+
+    section {
+      padding: 55px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    section h2 {
+      text-align: center;
+      font-size: 32px;
+      color: #8b1e0f;
+      margin-bottom: 30px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 18px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+      text-align: center;
+    }
+
+    .card h3 {
+      color: #8b1e0f;
+      margin-bottom: 12px;
+    }
+
+    .card p {
+      line-height: 1.6;
+    }
+
+    .recipe {
+      background: #f5d08a;
+      border-radius: 20px;
+      padding: 30px;
+      margin-top: 20px;
+    }
+
+    .recipe ul {
+      margin: 15px 0 0 20px;
+      line-height: 1.8;
+    }
+
+    footer {
+      background: #4b1f0d;
+      color: white;
+      text-align: center;
+      padding: 25px;
+      margin-top: 30px;
+    }
+
+    @media (max-width: 600px) {
+      .hero h2 {
+        font-size: 36px;
+      }
+
+      nav a {
+        display: inline-block;
+        margin: 5px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>🍫 NUTELLA</h1>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#storia">Storia</a>
+      <a href="#curiosita">Curiosità</a>
+      <a href="#ricette">Ricette</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero" id="home">
+      <div>
+        <h2>Il mondo della Nutella</h2>
+        <p>Scopri la storia, le curiosità e le ricette dedicate alla famosa crema alle nocciole.</p>
+        <a class="button" href="#storia">Scopri di più 🍫</a>
+      </div>
+    </section>
+
+    <section id="storia">
+      <h2>📖 La storia</h2>
+
+      <div class="card">
+        <h3>Dalle origini ad oggi</h3>
+        <p>
+          La storia di Nutella è legata alla tradizione italiana della
+          lavorazione delle nocciole e del cacao. Nel corso degli anni
+          è diventata una crema spalmabile conosciuta in moltissimi Paesi.
+        </p>
+      </div>
+    </section>
+
+    <section id="curiosita">
+      <h2>🤯 Curiosità</h2>
+
+      <div class="cards">
+
+        <div class="card">
+          <h3>🌍 In tutto il mondo</h3>
+          <p>Nutella è conosciuta e amata in tantissimi Paesi.</p>
+        </div>
+
+        <div class="card">
+          <h3>🥖 Colazione</h3>
+          <p>Uno degli abbinamenti più classici è pane e Nutella.</p>
+        </div>
+
+        <div class="card">
+          <h3>🍫 Nocciole e cacao</h3>
+          <p>La crema combina il gusto delle nocciole con quello del cacao.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="ricette">
+      <h2>👨‍🍳 Ricette</h2>
+
+      <div class="recipe">
+        <h3>🥞 Pancake alla Nutella</h3>
+
+        <p>Un'idea semplice per una colazione golosa.</p>
+
+        <ul>
+          <li>Pancake</li>
+          <li>Nutella</li>
+          <li>Frutta a piacere</li>
+          <li>Zucchero a velo</li>
+        </ul>
+
+        <br>
+
+        <p>
+          Prepara i pancake, aggiungi Nutella e completa con la frutta
+          che preferisci.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>🍫 Nutella Fan Site</p>
+    <p>Questo è un progetto amatoriale e non è il sito ufficiale di Nutella.</p>
+  </footer>
+
+</body>
+  </html>
